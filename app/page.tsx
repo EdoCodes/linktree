@@ -38,18 +38,18 @@ export default function Home() {
       icon: "👕"
     },
     {
-      title: "FearNoSwamp™",
-      url: "#",
-      description: "Rebellious American Merch",
-      gradient: "from-amber-600 to-orange-700",
-      icon: "🇺🇸"
-    },
-    {
       title: "Katana Supply",
       url: "https://www.katanasupply.com",
       description: "Samurai gear and collectibles",
       gradient: "from-stone-700 to-red-900",
       icon: "⚔️"
+    },
+    {
+      title: "FearNoSwamp™",
+      url: "#",
+      description: "Rebellious American Merch",
+      gradient: "from-amber-600 to-orange-700",
+      icon: "🇺🇸"
     }
   ];
 
